@@ -1,8 +1,18 @@
 # Animesh Paul
 
-My personal portfolio as a software and web developer based in Jamshedpur, India. It covers my projects, work at Gulmohar Resort, full-stack internship at IIT Jammu and computer science studies at Netaji Subhas University.
+I’m a software and web developer based in Jamshedpur, India. I build responsive websites and full-stack applications.
 
-## Projects
+## About me
+
+### Education
+
+| Qualification | University or board | Year | Result |
+| --- | --- | --- | --- |
+| B.Tech in Computer Science and Engineering | Netaji Subhas University, Jamshedpur | 2024–2028 | In progress |
+| Class XII, Science (PCM) | Jharkhand Academic Council, Ranchi | 2023 | 66% |
+| Class X | Central Board of Secondary Education (CBSE), Delhi | 2021 | 60% |
+
+## Selected projects
 
 | Project | Live site | Source code |
 | --- | --- | --- |
@@ -11,6 +21,11 @@ My personal portfolio as a software and web developer based in Jamshedpur, India
 | Milan Krishna Store | [Open site](https://milankrishnastore.netlify.app/) | [GitHub](https://github.com/Animesh1208/milan-krishna-store) |
 | SkinScope | [Open site](https://skinscopea.netlify.app/) | [GitHub](https://github.com/Animesh1208/skinscope) |
 | Gulmohar Resort Billing | [Open site](https://resort-billing-frontend.vercel.app/) | [GitHub](https://github.com/Animesh1208/resort-billing-app) |
+
+## Experience
+
+- **Gulmohar Resort, Lead Front-End Developer** (Dec 2024 – present). I built the resort website and billing dashboard and managed social media.
+- **IIT Jammu Summer School, Full-Stack Web Development Intern** (10 Jun – 10 Aug 2026). I connected web interfaces to server-side logic during the program with Techible and I3C.
 
 ## Run locally
 

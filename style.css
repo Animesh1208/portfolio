@@ -52,6 +52,13 @@ article p{margin-bottom:17px}
 .row{display:grid;grid-template-columns:30% 1fr;margin-top:32px;padding-top:30px;border-top:1px solid var(--line)}
 .row h3{margin-top:0}
 .row p{max-width:670px}
+.education{list-style:none;margin:0;padding:0}
+.education li{position:relative;padding-left:28px}
+.education li:not(:last-child){padding-bottom:26px}
+.education li:not(:last-child)::before{content:"";position:absolute;left:5px;top:13px;height:100%;width:1px;background:var(--line)}
+.education li::after{content:"";position:absolute;top:8px;left:0;width:11px;height:11px;background:var(--orange);border-radius:50%}
+.education h3{font-size:clamp(20px,2vw,24px);line-height:1.25;margin-bottom:4px}
+.education li p:last-child{color:var(--ink);font-size:15px;font-weight:600;margin-top:2px}
 strong{display:block;margin:12px 0}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tags span{color:inherit;border:1px solid var(--line);border-radius:20px;padding:8px 14px}

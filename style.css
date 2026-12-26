@@ -59,7 +59,7 @@ article p{margin-bottom:17px}
 .education li::after{content:"";position:absolute;top:8px;left:0;width:11px;height:11px;background:var(--orange);border-radius:50%}
 .education h3{font-size:clamp(20px,2vw,24px);line-height:1.25;margin-bottom:4px}
 .education li p:last-child{color:var(--ink);font-size:15px;font-weight:600;margin-top:2px}
-#hackathons-title{align-self:start;margin:0}
+#hackathons-title,#skills-title{align-self:start;margin:0}
 .hackathon{display:grid;grid-template-columns:clamp(84px,8vw,108px) 1fr;gap:22px;align-items:start}
 .hackathon + .hackathon{border-top:1px solid var(--line);margin-top:26px;padding-top:26px}
 .hackathon svg{width:100%;border-radius:16px;fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
@@ -74,8 +74,19 @@ article p{margin-bottom:17px}
   .hackathon .event{margin:0}
 }
 strong{display:block;margin:12px 0}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tags span{color:inherit;border:1px solid var(--line);border-radius:20px;padding:8px 14px}
+.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 28px;min-width:0}
+@supports (grid-template-rows:subgrid){
+  .skill{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}
+}
+.skill h4{display:flex;align-items:center;gap:11px;margin:0;font-size:20px;line-height:1.2;letter-spacing:-.035em}
+.skill svg{flex:none;width:40px;height:40px;padding:9px;border-radius:11px;fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round}
+.skill ul{display:flex;flex-wrap:wrap;align-content:start;gap:6px;list-style:none;margin:14px 0 10px;padding:0}
+.skill li{border:1px solid var(--line);border-radius:20px;padding:5px 10px;font-size:13px;font-weight:600}
+.skill p{font-size:15px;line-height:1.6}
+@media(max-width:960px) and (min-width:721px),(max-width:660px){
+  .skill-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .skill + .skill{padding-top:24px;border-top:1px solid var(--line)}
+}
 footer{background:var(--ink);color:white;padding:65px 0 36px}
 footer h2{margin-bottom:22px;font-size:64px}
 .contact-options,.footer-links,.socials{display:flex;align-items:center;flex-wrap:wrap;gap:20px 32px}

@@ -59,6 +59,20 @@ article p{margin-bottom:17px}
 .education li::after{content:"";position:absolute;top:8px;left:0;width:11px;height:11px;background:var(--orange);border-radius:50%}
 .education h3{font-size:clamp(20px,2vw,24px);line-height:1.25;margin-bottom:4px}
 .education li p:last-child{color:var(--ink);font-size:15px;font-weight:600;margin-top:2px}
+#hackathons-title{align-self:start;margin:0}
+.hackathon{display:grid;grid-template-columns:clamp(84px,8vw,108px) 1fr;gap:22px;align-items:start}
+.hackathon + .hackathon{border-top:1px solid var(--line);margin-top:26px;padding-top:26px}
+.hackathon svg{width:100%;border-radius:16px;fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.hackathon h4{font-size:clamp(20px,2vw,24px);letter-spacing:-.035em;line-height:1.25;margin:0}
+.hackathon .event{font-size:15px;font-weight:600;line-height:1.45;color:#a83b12;margin:5px 0 10px}
+@media(max-width:540px){
+  .hackathon{grid-template-columns:64px 1fr;gap:12px 14px}
+  .hackathon svg{border-radius:12px}
+  .hackathon>div{display:contents}
+  .hackathon h4{align-self:center}
+  .hackathon p{grid-column:1/-1}
+  .hackathon .event{margin:0}
+}
 strong{display:block;margin:12px 0}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tags span{color:inherit;border:1px solid var(--line);border-radius:20px;padding:8px 14px}

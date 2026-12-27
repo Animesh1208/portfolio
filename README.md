@@ -12,6 +12,10 @@ I’m a software and web developer based in Jamshedpur, India. I build responsiv
 | Class XII, Science (PCM) | Jharkhand Academic Council, Ranchi | 2023 | 66% |
 | Class X | Central Board of Secondary Education (CBSE), Delhi | 2021 | 60% |
 
+### Skills
+
+HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, SQL, Git, GitHub, Testing & debugging
+
 ## Selected projects
 
 | Project | Live site | Source code |
